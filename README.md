@@ -2,6 +2,8 @@
 
 A minimalist, responsive personal portfolio built with Next.js App Router, TypeScript, Tailwind CSS, Lucide React, Framer Motion, and next-themes.
 
+**Live site:** https://portfolio-sable-ten-20.vercel.app/
+
 ## Getting started
 
 ```bash
